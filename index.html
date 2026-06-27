@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Signup UI</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Create Account</h1>
+      <form id="form" novalidate>
+        <div class="field">
+          <i class="fa fa-user"></i
+          ><input id="name" placeholder="Full Name" /><small></small>
+        </div>
+        <div class="field">
+          <i class="fa fa-envelope"></i
+          ><input id="email" placeholder="Email" /><small></small>
+        </div>
+        <div class="field">
+          <i class="fa fa-phone"></i
+          ><input id="phone" placeholder="Phone Number" /><small></small>
+        </div>
+        <div class="gender-group">
+          <label class="gender-title">
+            <i class="fa-solid fa-venus-mars"></i>
+            Gender
+          </label>
+          <div class="gender-options">
+            <label class="gender-option">
+              <input type="radio" name="gender" value="Male" />
+              <span>Male</span>
+            </label>
+            <label class="gender-option">
+              <input type="radio" name="gender" value="Female" />
+              <span>Female</span>
+            </label>
+            <label class="gender-option">
+              <input type="radio" name="gender" value="Other" />
+              <span>Other</span>
+            </label>
+          </div>
+          <small id="genderError"></small>
+        </div>
+        <div class="field">
+          <i class="fa fa-lock"></i
+          ><input id="password" type="password" placeholder="Password" /><span
+            id="t1"
+            ><i class="fa fa-eye"></i></span
+          ><small></small>
+        </div>
+        <div class="field">
+          <i class="fa fa-lock"></i
+          ><input
+            id="confirm"
+            type="password"
+            placeholder="Confirm Password"
+          /><span id="t2"><i class="fa fa-eye"></i></span><small></small>
+        </div>
+        <label class="agree"
+          ><input id="agree" type="checkbox" /> I agree to the Terms &
+          Conditions</label
+        >
+        <small id="agreeErr"></small>
+        <button>Create Account</button>
+        <p>Already have an account? <a href="#">Login</a></p>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

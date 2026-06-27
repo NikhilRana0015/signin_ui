@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at top left, #7c3aed, transparent 30%),
+    radial-gradient(circle at bottom right, #06b6d4, transparent 30%),
+    linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 20px;
+}
+
+.card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 35px;
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.field {
+  position: relative;
+  margin: 16px 0;
+}
+
+.field i.fa {
+  position: absolute;
+  left: 15px;
+  top: 24px;
+  transform: translateY(-50%);
+  color: #cbd5e1;
+}
+
+.field span {
+  position: absolute;
+  right: 15px;
+  top: 0;
+  display: flex;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  color: #cbd5e1;
+  transition: color 0.3s ease;
+}
+
+.field span:hover {
+  color: #fff;
+}
+
+.field input {
+  width: 100%;
+  padding: 14px 45px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  outline: none;
+}
+
+/* Gender Section */
+
+.gender-group {
+  margin: 20px 0;
+}
+
+.gender-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.gender-options {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.gender-option {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gender-option:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #60a5fa;
+}
+
+.gender-option input {
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.gender-option span {
+  color: white;
+  font-size: 14px;
+}
+
+#genderError {
+  display: block;
+  margin-top: 8px;
+  color: #ffb4b4;
+  font-size: 12px;
+}
+
+.field small,
+#agreeErr {
+  display: block;
+  color: #ffb4b4;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.agree {
+  display: block;
+  margin: 12px 0;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6, #06b6d4);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+a {
+  color: #67e8f9;
+  text-decoration: none;
+}
